@@ -175,7 +175,7 @@ def finish_quiz():
     st.session_state.out_path = out_path
     st.session_state.json_path = json_path
 
-
+#there ui bug with loading the questions
 def render_quiz():
     questions = st.session_state.quiz_questions
     idx = st.session_state.q_index

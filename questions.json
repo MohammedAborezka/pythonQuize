@@ -1,0 +1,27 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "options": ["Paris", "London", "Berlin", "Madrid"],
+    "answer": "Paris"
+  },
+  {
+    "question": "Which data type is immutable in Python?",
+    "options": ["List", "Dictionary", "Tuple", "Set"],
+    "answer": "Tuple"
+  },
+  {
+    "question": "What does CPU stand for?",
+    "options": ["Central Process Utility", "Central Processing Unit", "Computer Personal Unit", "Central Processor Unification"],
+    "answer": "Central Processing Unit"
+  },
+  {
+    "question": "In Python, which keyword defines a function?",
+    "options": ["func", "def", "function", "define"],
+    "answer": "def"
+  },
+  {
+    "question": "What is 7 * 8?",
+    "options": ["54", "56", "58", "64"],
+    "answer": "56"
+  }
+]
